@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#E8D5F5" />
+  <title>Women Community Support</title>
+  <link rel="stylesheet" href="css/design-system.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <div id="app" role="main" aria-live="polite"></div>
+
+  <nav class="bottom-nav" id="bottom-nav" role="navigation" aria-label="Main navigation">
+    <a href="#/feed" class="nav-item" data-route="feed" aria-label="Feed">
+      <span class="nav-icon" aria-hidden="true">🏠</span>
+      <span class="nav-label">Feed</span>
+    </a>
+    <a href="#/help" class="nav-item" data-route="help" aria-label="Help">
+      <span class="nav-icon" aria-hidden="true">💬</span>
+      <span class="nav-label">Help</span>
+    </a>
+    <a href="#/groups" class="nav-item" data-route="groups" aria-label="Groups">
+      <span class="nav-icon" aria-hidden="true">👥</span>
+      <span class="nav-label">Groups</span>
+    </a>
+    <a href="#/notifications" class="nav-item" data-route="notifications" aria-label="Notifications">
+      <span class="nav-icon" aria-hidden="true">🔔</span>
+      <span class="nav-label">Alerts</span>
+      <span class="badge" id="notif-badge" style="display:none" aria-label="unread notifications"></span>
+    </a>
+    <a href="#/profile" class="nav-item" data-route="profile" aria-label="Profile">
+      <span class="nav-icon" aria-hidden="true">👤</span>
+      <span class="nav-label">Profile</span>
+    </a>
+  </nav>
+
+  <script src="js/store.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="screens/auth.js"></script>
+  <script src="screens/register-username.js"></script>
+  <script src="screens/guidelines.js"></script>
+  <script src="screens/feed.js"></script>
+  <script src="screens/post-detail.js"></script>
+  <script src="screens/help.js"></script>
+  <script src="screens/groups.js"></script>
+  <script src="screens/group-detail.js"></script>
+  <script src="screens/notifications.js"></script>
+  <script src="screens/profile.js"></script>
+  <script src="js/router.js"></script>
+</body>
+</html>
